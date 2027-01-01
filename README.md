@@ -1,5 +1,19 @@
 # PySpark: 1,000 Examples - Companion Code
 
+
+<p align="center">
+  <a href="samples/PySpark-1000-Examples-Sample.pdf">
+    <img src="py1000.jpeg" alt="PySpark: 1,000 Examples cover - click to download the free sample PDF" width="320">
+  </a>
+</p>
+
+<p align="center">
+  <a href="samples/PySpark-1000-Examples-Sample.pdf">Download the free 50-page sample (PDF)</a>
+  &nbsp;|&nbsp;
+  <a href="https://www.amazon.com/dp/YOUR-KINDLE-ASIN">Buy the full book on Amazon</a>
+</p>
+
+
 > Official code companion for the eBook **[PySpark: 1,000 Examples: A Practical Reference for Data Engineers](https://www.amazon.com/dp/YOUR-KINDLE-ASIN)** - available on Amazon Kindle.
 
 This repository contains the reference environment and dataset generator for the book. Combined with the Docker image, it is everything you need to practice the 1,000 examples locally - matching the exact environment they were verified against.
